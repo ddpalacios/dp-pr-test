@@ -9,6 +9,10 @@ def f_to_c(fahrenheit):
     return (fahrenheit - 32) * 5 / 9
 
 
+def c_to_k(celsius):
+    return celsius + 273.15
+
+
 def describe(celsius):
     if celsius <= 0:
         return "freezing"
