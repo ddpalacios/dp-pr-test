@@ -17,3 +17,7 @@ def describe(celsius):
     if celsius < 25:
         return "mild"
     return "hot"
+
+
+def c_to_k(celsius):
+    return celsius + 273.15
