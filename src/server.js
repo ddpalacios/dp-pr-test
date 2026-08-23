@@ -4,6 +4,7 @@ const http = require('http');
 const routes = {
   '/health': (req, res) => { res.writeHead(200); res.end('ok'); },
   '/hello': (req, res) => { res.writeHead(200); res.end('hello world'); },
+  '/time': (req, res) => { res.writeHead(200); res.end(new Date().toISOString()); },
 };
 
 const server = http.createServer((req, res) => {
