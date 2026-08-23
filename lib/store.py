@@ -21,3 +21,8 @@ def get(key):
 
 def delete(key):
     _DATA.pop(key, None)
+
+
+def keys():
+    now = time.time()
+    return [k for k, (v, expires) in _DATA.items() if expires is None or now <= expires]
